@@ -47,6 +47,8 @@ include(":ApiDemos:reviewer")
 project(":ApiDemos:reviewer").projectDir = file("ApiDemos/project/reviewer")
 
 // FireMarkers
+include(":IssueRepros:map-color-scheme-19")
+project(":IssueRepros:map-color-scheme-19").projectDir = file("IssueRepros/map-color-scheme-19")
 include(":FireMarkers:app")
 project(":FireMarkers:app").projectDir = file("FireMarkers/app")
 

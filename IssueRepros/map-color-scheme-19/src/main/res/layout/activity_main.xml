@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true"
+    android:orientation="vertical"
+    android:padding="8dp">
+
+    <Button
+        android:id="@+id/no_options"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="newInstance() (no options)" />
+
+    <Button
+        android:id="@+id/empty_options"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="newInstance(GoogleMapOptions())" />
+
+    <Button
+        android:id="@+id/light_options"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="newInstance(GoogleMapOptions().mapColorScheme(LIGHT))" />
+
+    <CheckBox
+        android:id="@+id/apply_light"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Call setMapColorScheme(LIGHT) in onMapReady" />
+
+    <CheckBox
+        android:id="@+id/reattach"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Call getMapAsync again after the activity is recreated" />
+
+    <Button
+        android:id="@+id/read_scheme"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Read getMapColorScheme() of the current map" />
+
+    <TextView
+        android:id="@+id/status"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textIsSelectable="true" />
+
+    <FrameLayout
+        android:id="@+id/map_container"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+</LinearLayout>
