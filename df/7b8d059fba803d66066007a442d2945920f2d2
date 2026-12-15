@@ -1,0 +1,29 @@
+IssueRepros/map-color-scheme-19/README.md
+  s_495ab19c6a49c9::t_6159753ed448d2 1-40
+IssueRepros/map-color-scheme-19/build.gradle.kts
+  s_495ab19c6a49c9::t_d52f864ec2449d 1-53
+IssueRepros/map-color-scheme-19/src/main/AndroidManifest.xml
+  s_495ab19c6a49c9::t_4e41f71bc90375 1-23
+IssueRepros/map-color-scheme-19/src/main/java/com/example/mapcolorscheme19/MainActivity.kt
+  s_495ab19c6a49c9::t_6fd665d03b543b 1-115
+IssueRepros/map-color-scheme-19/src/main/res/layout/activity_main.xml
+  s_495ab19c6a49c9::t_e4dce596ad716f 1-56
+settings.gradle.kts
+  s_495ab19c6a49c9::t_9ad232f93e7a8d 50-51
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "df7b8d059fba803d66066007a442d2945920f2d2",
+  "prompts": {},
+  "sessions": {
+    "s_495ab19c6a49c9": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "32f23371-e209-4dff-8b59-63b73a0cce10",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Mohammad Younis <myounis97@icloud.com>"
+    }
+  }
+}
