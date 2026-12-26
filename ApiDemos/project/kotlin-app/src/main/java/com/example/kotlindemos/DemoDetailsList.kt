@@ -214,6 +214,11 @@ class DemoDetailsList {
                 TagsDemoActivity::class.java,
             ),
             DemoDetails(
+                R.string.tall_marker_icon_demo_label,
+                R.string.tall_marker_icon_demo_description,
+                TallMarkerIconDemoActivity::class.java,
+            ),
+            DemoDetails(
                 R.string.tile_coordinate_demo_label,
                 R.string.tile_coordinate_demo_description,
                 TileCoordinateDemoActivity::class.java,

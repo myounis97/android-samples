@@ -173,6 +173,9 @@
             android:name=".TagsDemoActivity"
             android:exported="true" />
         <activity
+            android:name=".TallMarkerIconDemoActivity"
+            android:exported="true" />
+        <activity
             android:name=".TileCoordinateDemoActivity"
             android:exported="true" />
         <activity

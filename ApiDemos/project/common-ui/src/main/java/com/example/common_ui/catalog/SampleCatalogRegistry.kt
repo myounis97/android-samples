@@ -276,6 +276,23 @@ object SampleCatalogRegistry {
             kotlinActivity = "com.example.kotlindemos.MarkerCloseInfoWindowOnRetapDemoActivity",
             javaActivity = "com.example.mapdemo.MarkerCloseInfoWindowOnRetapDemoActivity",
         ),
+        SampleItem(
+            id = "com.example.kotlindemos.TallMarkerIconDemoActivity",
+            title = "Tall Marker Icon",
+            description = "Reproduces markers that are not drawn when their icon is tall.",
+            category = "Markers & Overlays",
+            complexity = Complexity.SNIPPET,
+            tags = listOf("#markers", "#icons", "#bitmap"),
+            apiCalls = listOf(
+                "BitmapDescriptorFactory.fromBitmap(Bitmap)",
+                "GoogleMap.addMarker(MarkerOptions)",
+                "Marker.setIcon(BitmapDescriptor)",
+            ),
+            purpose = "Reproduces an issue: a marker with a 400 px tall icon is not drawn.",
+            successCriteria = "The magenta marker over Sydney is visible after tapping either button.",
+            failureIndicators = "The magenta marker is missing after tapping Change icon or New map.",
+            kotlinActivity = "com.example.kotlindemos.TallMarkerIconDemoActivity",
+        ),
 
         // ==========================================
         // 📐 SHAPES & GEOMETRY

@@ -154,6 +154,12 @@
     <string name="tags_demo_label">Tags</string>
     <string name="tags_demo_description">Demonstrates how to get and set tags on API objects.</string>
     <string name="tags_demo_map_description">Map with a circle, ground overlay, marker, polygon and polyline.</string>
+    <string name="tall_marker_icon_change">Change icon</string>
+    <string name="tall_marker_icon_demo_label">Tall Marker Icon</string>
+    <string name="tall_marker_icon_demo_description">Reproduces markers that are not drawn when their icon is tall.</string>
+    <string name="tall_marker_icon_height">Icon height now: %1$d px</string>
+    <string name="tall_marker_icon_instructions">Expected: a magenta marker over Sydney at all times. Wait until the map has loaded, then tap a button. Change icon: the marker switches between a 298 px and a 400 px tall icon. New map: a new map, with the 400 px icon from the start. With 400 px the marker is often missing.</string>
+    <string name="tall_marker_icon_new_map">New map</string>
     <string name="tap_instructions">Tap or long press on the map</string>
     <string name="terrain">Terrain</string>
     <string name="tile_coordinate_demo_label">Tile Coordinate Overlay</string>
